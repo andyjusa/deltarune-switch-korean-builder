@@ -1,0 +1,6 @@
+[project]
+name = "deltarune-switch-korean-builder"
+version = "0.1.0"
+description = "Build a DELTARUNE Korean LayeredFS mod from a user-extracted Switch v1.09 RomFS"
+requires-python = ">=3.11"
+dependencies = []

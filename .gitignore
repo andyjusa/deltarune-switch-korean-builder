@@ -1,0 +1,8 @@
+.cache/
+.venv/
+dist/
+integration-dist/
+*.zip
+.DS_Store
+__pycache__/
+.pytest_cache/
